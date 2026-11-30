@@ -25,4 +25,7 @@ The value must match the one on the release page.
 
 Installers, update files and checksums only. There is no source code here.
 
-Lab is free. Questions or problems: lab@d3w3y.co
+Lab is free to use. It is proprietary software: its source code is not public, and free to use does not mean free to
+copy, change or resell.
+
+Questions or problems: lab@d3w3y.co
